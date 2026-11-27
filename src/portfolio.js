@@ -21,9 +21,9 @@ const illustration = {
 
 const greeting = {
   username: "Chethan P",
-  title: "Hi all, I'm Chethan",
+  title: "Hi, I'm Chethan",
   subTitle: emoji(
-    "Master’s in Computer Science | Data Engineering, Analytics and Visualization Enthusiast| A passionate Data Enthusiast with keen interest in Data Engineering and Data Analysis and visualisation.🚀 I enjoy transforming data into insights and building intelligent with Python, SQL, Machine Learning, Deep Learning, and Data Visualization and some other cool libraries and frameworks."
+    "Data Engineer and Business Analyst who thinks about the product. I work with stakeholders to turn business needs into features, validate Snowflake data with SQL, and support Agile delivery, functional testing, and AI-enabled workflows."
   ),
   resumeLink:
     "https://drive.google.com/file/d/1b0RsKDnggaq4j-9GbVDZ97U0FNaErHyf/view?usp=drive_link", // Set to empty to hide the button
@@ -46,31 +46,49 @@ const socialMediaLinks = {
 
 const skillsSection = {
   title: "What I do",
-  subTitle: "DATA ENGINEER & ML ENTHUSIAST WHO LOVES SOLVING REAL-WORLD PROBLEMS",
+  subTitle:
+    "DATA ENGINEER & BUSINESS ANALYST CONNECTING BUSINESS NEEDS TO DATA PRODUCTS",
   skills: [
-    emoji( "⚡ Develop highly interactive Front end / User Interfaces for your web and mobile applications"),
-    emoji("⚡ Design and deliver robust full-stack applications with modern frameworks"),
-    emoji( "⚡ Leverage cloud platforms to build scalable, reliable, and secure systems"),
-    emoji("⚡ Transform complex data into clear, interactive visualizations and insights")
+    emoji(
+      "⚡ Build and maintain data pipelines across cloud platforms and warehouses"
+    ),
+    emoji(
+      "⚡ Translate stakeholder needs into requirements and product features"
+    ),
+    emoji("⚡ Validate data and support functional testing and Agile delivery"),
+    emoji("⚡ Explore AI-enabled workflows for QA and team productivity")
   ],
 
   /* Make Sure to include correct Font Awesome Classname to view your icon
 https://fontawesome.com/icons?d=gallery */
 
   softwareSkills: [
-    { skillName: "Python", fontAwesomeClassname: "fab fa-python" },
-    { skillName: "SQL", fontAwesomeClassname: "fas fa-database" },
-    { skillName: "MATLAB", fontAwesomeClassname: "fas fa-square-root-alt" },
-    { skillName: "TensorFlow", fontAwesomeClassname: "fas fa-brain" },
-    { skillName: "Machine Learning", fontAwesomeClassname: "fas fa-robot" },
-    { skillName: "Deep Learning", fontAwesomeClassname: "fas fa-network-wired" },
-    { skillName: "Tableau", fontAwesomeClassname: "fas fa-chart-bar" },
-    { skillName: "Power BI", fontAwesomeClassname: "fas fa-chart-pie" },
-    { skillName: "Pandas / NumPy", fontAwesomeClassname: "fas fa-table" },
-    { skillName: "AWS", fontAwesomeClassname: "fab fa-aws" },
-    { skillName: "PostgreSQL / MySQL", fontAwesomeClassname: "fas fa-database" },
-    { skillName: "Git", fontAwesomeClassname: "fab fa-github" }
-
+    {skillName: "Python", fontAwesomeClassname: "fab fa-python"},
+    {skillName: "SQL", fontAwesomeClassname: "fas fa-database"},
+    {skillName: "Snowflake", fontAwesomeClassname: "fas fa-snowflake"},
+    {skillName: "dbt", fontAwesomeClassname: "fas fa-database"},
+    {
+      skillName: "dbt Snapshots / SCD Type 2",
+      fontAwesomeClassname: "fas fa-history"
+    },
+    {skillName: "Snowpipe", fontAwesomeClassname: "fas fa-stream"},
+    {skillName: "ETL / SSIS", fontAwesomeClassname: "fas fa-project-diagram"},
+    {skillName: "SSMS", fontAwesomeClassname: "fas fa-database"},
+    {skillName: "Azure Data Factory", fontAwesomeClassname: "fas fa-cloud"},
+    {skillName: "Azure Storage Accounts", fontAwesomeClassname: "fas fa-cloud"},
+    {skillName: "Fivetran", fontAwesomeClassname: "fas fa-sync"},
+    {skillName: "Azure DevOps", fontAwesomeClassname: "fas fa-code-branch"},
+    {skillName: "Visual Studio", fontAwesomeClassname: "fas fa-code"},
+    {skillName: "Tableau", fontAwesomeClassname: "fas fa-chart-bar"},
+    {skillName: "Power BI", fontAwesomeClassname: "fas fa-chart-pie"},
+    {skillName: "AWS", fontAwesomeClassname: "fab fa-aws"},
+    {skillName: "Git", fontAwesomeClassname: "fab fa-github"},
+    {skillName: "MCP", fontAwesomeClassname: "fas fa-network-wired"},
+    {skillName: "Postman", fontAwesomeClassname: "fas fa-paper-plane"},
+    {skillName: "Jira", fontAwesomeClassname: "fab fa-jira"},
+    {skillName: "Confluence", fontAwesomeClassname: "fas fa-book"},
+    {skillName: "CoCo (Cortex Code)", fontAwesomeClassname: "fas fa-robot"},
+    {skillName: "AI Skills", fontAwesomeClassname: "fas fa-brain"}
   ],
   display: true // Set false to hide this section, defaults to true
 };
@@ -85,13 +103,9 @@ const educationInfo = {
       logo: require("./assets/images/ud.png"),
       subHeader: "Master of Science in Computer Science",
       duration: "August 2023 - May 2025",
-      desc: "Focused on Data Visualization, Advanced Python, SQL, Artificial Intelligence, and Deep Learning",
-      descBullets: [
-        // "Software Engineering Certificate",
-        // "University Honors Scholar",
-        // "Mantei/ MAE Scholar"
-      ]
-    },
+      desc: "Master of Science in Computer Science, May 2025.",
+      descBullets: []
+    }
   ]
 };
 
@@ -101,19 +115,19 @@ const techStack = {
   viewSkillBars: true, //Set it to true to show Proficiency Section
   experience: [
     {
-      Stack: "Python & Data Engineering", //Insert stack or technology you have experience in
-      progressPercentage: "95%" //Insert relative proficiency in percentage
+      Stack: "Snowflake & Data Engineering",
+      progressPercentage: "90%"
     },
     {
       Stack: "Data Visualization",
       progressPercentage: "90%"
     },
     {
-      Stack: "Machine Learning / Deep Learning",
-      progressPercentage: "70%"
-    },
+      Stack: "Cloud Data Platforms",
+      progressPercentage: "85%"
+    }
   ],
-  displayCodersrank: false // Set true to display codersrank badges section need to changes your username in src/containers/skillProgress/skillProgress.js:17:62, defaults to false
+  displayCodersrank: false
 };
 
 // Work Experience
@@ -121,58 +135,52 @@ const workExperiences = {
   display: true,
   experience: [
     {
-      role: "Data Coordinator",
+      role: "Data Engineer",
+      company: "Compunnel Inc.",
+      date: "April 2026 – Present",
+      descBullets: [
+        "Moving data pipelines from SQL Server to Snowflake as the legacy data warehouse is decommissioned.",
+        "Working with SSIS, SQL Server Agent, Azure Data Factory, and dbt Cloud.",
+        "Building AI-agent proofs of concept and AI skills for QA.",
+        "Using MCP to connect Jira and Confluence to AI tools.",
+        "Gathering requirements from stakeholders."
+      ]
+    },
+    {
+      role: "Data Engineer",
+      company: "Lakshya Technologies Inc.",
+      date: "August 2025 – March 2026",
+      descBullets: [
+        "Built ETL/ELT pipelines with SQL, Python, AWS S3, Lambda, Glue, and dbt.",
+        "Participated in sprint ceremonies.",
+        "Documented data lineage and supported data governance."
+      ]
+    },
+    {
+      role: "Business Data Analyst",
       company: "Zenerals Contracts and Services",
       companylogo: require("./assets/images/zenerals_logo.jpg"),
       date: "May 2022 – May 2023",
       descBullets: [
-        "Coordinated with project managers, engineers, and field teams across 90+ projects to gather and validate requirements and measurements.",
-        "Cleaned, verified, and structured operational data using Excel (VLOOKUP, INDEX-MATCH, pivot tables) for accurate reporting.",
-        "Automated dashboards and reporting workflows, reducing manual effort by 40% and enabling same-day insights for stakeholders."
+        "Gathered requirements and validated operational data.",
+        "Analyzed operational data using Excel.",
+        "Built automated reports that reduced manual reporting work by 40%."
       ]
     }
   ]
 };
 
-
 // Some big projects you have worked on
 
 const bigProjects = {
   title: "Personal Projects",
-  subtitle: "SOME STARTUPS AND COMPANIES THAT I HELPED TO CREATE THEIR TECH",
+  subtitle: "SELECTED DATA, ANALYTICS, AND SOFTWARE PROJECTS",
   projects: [
     {
-      image: require("./assets/images/petigree.png"),
-      projectName: "Pet-igree",
-      projectDesc: "Built a containerized full-stack application featuring RESTful APIs, JWT-based authentication, real-time chat functionality through WebSocket, and scalable data models using SQLAlchemy ORM. The user interface was designed in Figma and implemented as a responsive, component-driven frontend with React Context and Material UI. The application also integrated a CNN-based pet breed classification system, image moderation using the Vision API, and location-based pet matching powered by geospatial filtering.",
-      footerLink: [
-        {
-          name: "Github Repo",
-          url: "https://github.com/reeserapin/Senior-Design-Project"
-        }
-        //  you can add extra buttons here.
-      ]
-      },
-      {
-      image: require("./assets/images/avatar.png"),
-      projectName: "Avatar Transcript Stats",
-      projectDesc: "Developed an interactive data visualization project using Avatar: The Last Airbender transcripts, transforming dialogue and story data into engaging insights. Built with JavaScript, D3.js, and Leaflet, the app features a character–episode grid chart, streamgraphs to compare phrase frequencies, and a custom Avatar world map with clickable locations from Books 1–3. Designed with an Avatar-themed aesthetic, the project highlights skills in data wrangling, visualization design, and interactive storytelling.",
-      footerLink: [
-        {
-          name: "Visit Website",
-          url: "https://webbending.netlify.app/"
-        },
-        {
-          name: "Github Repo",
-          url: "https://github.com/24varshag/Web-Bending"
-        }
-        //  you can add extra buttons here.
-      ]
-    },  
-        {
       image: require("./assets/images/yahoo.png"),
       projectName: "Yahoo.com redisign",
-      projectDesc: "Redesigned Yahoo.com with a modern, user-centered interface, focusing on streamlined navigation, improved accessibility, and visually consistent branding. Created high-fidelity mockups in Figma and implemented a responsive prototype with HTML, CSS, and JavaScript, emphasizing clean layouts, intuitive content organization, and enhanced readability. The project demonstrates expertise in UI/UX design, front-end development, and usability improvements for large-scale web platforms.",
+      projectDesc:
+        "Redesigned Yahoo.com with a modern, user-centered interface, focusing on streamlined navigation, improved accessibility, and visually consistent branding. Created high-fidelity mockups in Figma and implemented a responsive prototype with HTML, CSS, and JavaScript, emphasizing clean layouts, intuitive content organization, and enhanced readability. The project demonstrates expertise in UI/UX design, front-end development, and usability improvements for large-scale web platforms.",
       footerLink: [
         {
           name: "Visit Website",
@@ -181,10 +189,11 @@ const bigProjects = {
         //  you can add extra buttons here.
       ]
     },
-        {
+    {
       image: require("./assets/images/earthquake.png"),
       projectName: "World Earthquake Data",
-      projectDesc: "Developed an interactive web app visualizing 20 years of global earthquake data with JavaScript, D3.js, and Leaflet, allowing users to explore seismic patterns through dynamic maps, dual time sliders, and magnitude/depth filters. The platform integrates interactive charts, brushing and linking, and animation to reveal trends in frequency and intensity, highlighting expertise in data visualization, geospatial mapping, and interactive dashboard development.",
+      projectDesc:
+        "Developed an interactive web app visualizing 20 years of global earthquake data with JavaScript, D3.js, and Leaflet, allowing users to explore seismic patterns through dynamic maps, dual time sliders, and magnitude/depth filters. The platform integrates interactive charts, brushing and linking, and animation to reveal trends in frequency and intensity, highlighting expertise in data visualization, geospatial mapping, and interactive dashboard development.",
       footerLink: [
         {
           name: "Visit Website",
@@ -193,17 +202,11 @@ const bigProjects = {
         //  you can add extra buttons here.
       ]
     },
-      {
+    {
       image: require("./assets/images/wishlist.png"),
       projectName: "Universal Wishlist",
-      projectDesc: "Designed and developed a user-friendly web application for creating, customizing, and managing personalized wish lists. The front end was built with Jinja, HTML, and CSS, while Python and Flask handled full-stack functionality with secure data management. Integrated web scraping using BeautifulSoup and Requests to extract and parse product information from external websites, enabling automated data retrieval and dynamic population of wish list entries.",
-      // footerLink: [
-      //   {
-      //     name: "Visit Website",
-      //     url: "http://saayahealth.com/"
-      //   }
-      //   //  you can add extra buttons here.
-      // ]
+      projectDesc:
+        "Designed and developed a user-friendly web application for creating, customizing, and managing personalized wish lists. The front end was built with Jinja, HTML, and CSS, while Python and Flask handled full-stack functionality with secure data management. Integrated web scraping using BeautifulSoup and Requests to extract and parse product information from external websites, enabling automated data retrieval and dynamic population of wish list entries."
     }
   ],
   display: true // Set false to hide this section, defaults to true
@@ -220,23 +223,13 @@ const achievementSection = {
   achievementsCards: [
     {
       title: "Stanford ML Certification",
-      subtitle:
-        "Completed a Machine Learning certification by Andrew Ng",
+      subtitle: "Completed a Machine Learning certification by Andrew Ng",
       image: require("./assets/images/MLcert.png"),
-      // imageAlt: "Google Code-In Logo",
       footerLink: [
         {
           name: "Certification",
           url: "https://www.coursera.org/account/accomplishments/specialization/3J8FDXMWPMYR"
-        },
-        // {
-        //   name: "Award Letter",
-        //   url: "https://drive.google.com/file/d/0B7kazrtMwm5dekxBTW5hQkg2WXUyR3QzQmR0VERiLXlGRVdF/view?usp=sharing"
-        // },
-        // {
-        //   name: "Google Code-in Blog",
-        //   url: "https://opensource.googleblog.com/2019/01/google-code-in-2018-winners.html"
-        // }
+        }
       ]
     },
     {
@@ -244,36 +237,23 @@ const achievementSection = {
       subtitle:
         "Won an award for achieving the top GPA in my graduating class at the University of Cincinnati",
       image: require("./assets/images/GPAaward.jpg"),
-      // imageAlt: "Google Assistant Action Logo",
-      footerLink: [
-        // {
-        //   name: "View Google Assistant Action",
-        //   url: "https://assistant.google.com/services/a/uid/000000100ee688ee?hl=en"
-        // }
-      ]
+      footerLink: []
     },
 
     {
       title: "Mantei/MAE Award",
-      subtitle: "Received the Mantei Outstanding Academic Excellence award by Dr.Thomas Mantei",
+      subtitle:
+        "Received the Mantei Outstanding Academic Excellence award by Dr.Thomas Mantei",
       image: require("./assets/images/MAE.jpeg"),
-      // imageAlt: "PWA Logo",
-      footerLink: [
-        // {name: "Certification", url: ""},
-        // {
-        //   name: "Final Project",
-        //   url: "https://pakistan-olx-1.firebaseapp.com/"
-        // }
-      ]
+      footerLink: []
     }
   ],
   display: true // Set false to hide this section, defaults to true
 };
 
-
 // Resume Section
 const resumeSection = {
-  title: "ChethanP_Resume",
+  title: "Chethan Palapuram — Resume",
   subtitle: "Feel free to download my resume",
   display: true
 };
@@ -281,9 +261,10 @@ const resumeSection = {
 // Contact Section
 const contactInfo = {
   title: emoji("Contact Me ☎️"),
-  subtitle: "Interested in data, ML, or software projects? Let's talk!",
-  number: "(937) 321-4806",
-  email_address: "chethanpalapuram+portfolio@gmail.com"
+  subtitle:
+    "Interested in data engineering, analytics, or product work? Let's talk!",
+  number: "(937) 694-3621",
+  email_address: "chethanpalapuram@gmail.com"
 };
 
 const twitterDetails = {
