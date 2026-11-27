@@ -49,6 +49,3 @@ npm test -- --watchAll=false
 - [LinkedIn](https://www.linkedin.com/in/chethan-p1/)
 - [GitHub](https://github.com/ChethanPalapuram)
 
-## License
-
-This project is distributed under the GNU General Public License, version 3. See [`LICENSE`](LICENSE) for the license text.
